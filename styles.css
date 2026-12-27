@@ -186,6 +186,60 @@ button {
   color: var(--text-light);
 }
 
+/* Architectural Wordmark Logo (DÖŞEME / — / SANAT) */
+.brand-wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  color: #FFFFFF;
+  line-height: 1;
+  transition: opacity 0.3s var(--ease-smooth);
+}
+
+.brand-wordmark:hover {
+  opacity: 0.88;
+}
+
+.wm-top {
+  font-family: var(--font-sans);
+  font-size: 1.08rem;
+  font-weight: 400;
+  letter-spacing: 0.42em;
+  padding-left: 0.42em;
+  color: #FFFFFF;
+}
+
+.wm-rule {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.82);
+  margin: 6px 0 5px;
+}
+
+.wm-bottom {
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.56em;
+  padding-left: 0.56em;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.brand-wordmark-lg .wm-top {
+  font-size: 1.45rem;
+}
+
+.brand-wordmark-lg .wm-rule {
+  margin: 8px 0 7px;
+}
+
+.brand-wordmark-lg .wm-bottom {
+  font-size: 0.82rem;
+}
+
 .brand-monogram {
   width: 40px;
   height: 40px;
@@ -1624,19 +1678,18 @@ button {
   .footer {
     padding-bottom: 98px;
   }
-  .brand-monogram {
-    width: 34px;
-    height: 34px;
-    font-size: 1.2rem;
+  .wm-top {
+    font-size: 0.94rem;
+    letter-spacing: 0.36em;
+    padding-left: 0.36em;
   }
-  .brand-name {
-    font-size: 0.95rem;
-    white-space: nowrap;
-    letter-spacing: 0.05em;
+  .wm-rule {
+    margin: 5px 0 4px;
   }
-  .brand-sub {
-    font-size: 0.58rem;
-    letter-spacing: 0.14em;
+  .wm-bottom {
+    font-size: 0.54rem;
+    letter-spacing: 0.48em;
+    padding-left: 0.48em;
   }
   .mobile-sticky-bar {
     display: flex;

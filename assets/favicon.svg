@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#111111"/>
+  <text x="32" y="29" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="3">D</text>
+  <line x1="16" y1="36" x2="48" y2="36" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.85"/>
+  <text x="32" y="52" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="3">S</text>
+</svg>
