@@ -1,6 +1,10 @@
 # DÖŞEME SANAT — Luxury Upholstery Atelier Landing Page
 
-Modern, mobil öncelikli ve yüksek dönüşüm odaklı bir koltuk döşeme atölyesi web sitesi demosu. Sıfır bağımlılıkla (**zero-build HTML5 + Modern CSS3 + Vanilla JS**) geliştirilmiştir.
+Modern, mobil öncelikli ve yüksek dönüşüm odaklı bir koltuk döşeme atölyesi konsept web sitesi. Sıfır bağımlılıkla (**zero-build HTML5 + Modern CSS3 + Vanilla JS**) geliştirilmiştir.
+
+🔗 **Canlı Demo:** https://cihangirknt.github.io/dosemesanat-demo/
+
+*(Not: Bu bir portfolyo konsept projesidir; WhatsApp ve telefon butonları canlı numaraya bağlı değildir, demo bildirimi gösterir.)*
 
 ## Öne Çıkan Özellikler
 

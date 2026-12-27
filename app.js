@@ -3,7 +3,30 @@
    ========================================================================== */
 
 (() => {
-  const PHONE = '905464781158';
+  /* Demo Toast Helper (Portfolio Mode — no external phone/WhatsApp number) */
+  const demoToast = document.getElementById('demoToast');
+  let toastTimer = null;
+  const showDemoToast = (message) => {
+    if (!demoToast) return;
+    demoToast.textContent = message;
+    demoToast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => demoToast.classList.remove('show'), 3200);
+  };
+
+  document.querySelectorAll('[data-demo-action]').forEach((el) => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const type = el.dataset.demoAction;
+      if (type === 'whatsapp') {
+        showDemoToast('Portfolyo demosu: Canlı yayında bu buton hazırlanan mesajla WhatsApp’ı açar.');
+      } else if (type === 'phone') {
+        showDemoToast('Portfolyo demosu: Canlı yayında bu buton doğrudan işletme telefonunu arar.');
+      } else {
+        showDemoToast('Portfolyo demosu: Harici sosyal medya bağlantısı devre dışı bırakıldı.');
+      }
+    });
+  });
 
   /* 1. Navbar scroll state & mobile drawer */
   const navbar = document.getElementById('navbar');
@@ -283,8 +306,6 @@
         lbCat.textContent = cat;
         lbTitle.textContent = title;
         lbDesc.textContent = desc;
-        const msg = `Merhaba Osman Usta, sitenizdeki "${title}" modeline benzer bir yenileme için fiyat almak istiyorum.`;
-        lbWa.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
         lbImg.classList.remove('switching');
       };
 
@@ -366,25 +387,21 @@
     });
   });
 
-  /* 7. Smart WhatsApp Quote Wizard */
+  /* 7. Smart WhatsApp Quote Wizard (Demo Preview Only) */
   let selectedItem = 'Koltuk Takımı';
-  let selectedArea = 'Afşin';
+  let selectedArea = 'Merkez';
   const areaAblative = {
-    'Afşin': "Afşin'den",
-    'Elbistan': "Elbistan'dan",
-    'Göksun': "Göksun'dan",
-    'Kahramanmaraş': "Kahramanmaraş'tan"
+    'Merkez': "Merkez'den",
+    'Kuzey İlçe': "Kuzey İlçe'den",
+    'Güney İlçe': "Güney İlçe'den",
+    'Çevre Bölge': "Çevre Bölge'den"
   };
   const waPreviewText = document.getElementById('waPreviewText');
-  const waSubmitBtn = document.getElementById('waSubmitBtn');
 
   const updateWhatsApp = () => {
     const fromArea = areaAblative[selectedArea] || `${selectedArea}'dan`;
-    const msg = `Merhaba Osman Usta, ${fromArea} yazıyorum. ${selectedItem} yenileme için fotoğraf gönderip fiyat almak istiyorum.`;
+    const msg = `Merhaba, ${fromArea} yazıyorum. ${selectedItem} yenileme için fotoğraf gönderip fiyat almak istiyorum.`;
     if (waPreviewText) waPreviewText.textContent = msg;
-    if (waSubmitBtn) {
-      waSubmitBtn.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
-    }
   };
 
   document.querySelectorAll('#itemChips .chip').forEach((btn) => {
